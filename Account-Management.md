@@ -1,0 +1,1 @@
+![Account Management Flowchart](https://github.com/kyle-rader/outinscience.com/blob/dev/public/modules/core/img/OutInScienceAccountManagementFlowchart?raw=true)
